@@ -1,47 +1,37 @@
-<p align="center">
-  <img src="../docs/images/logo.png" width="400" alt="LightRAG Logo">
-</p>
+# Grasp
+> **Local Knowledge Graph management and context retrieval.**
 
-<p align="center">
-  <b>LightRAG</b><br>
-  Knowledge graph RAG engine for deep local inference.
-</p>
+Grasp provides a structured foundation for knowledge-graph based RAG (Retrieval-Augmented Generation). It manages thousands of local data nodes to provide agents with pinpoint context, ensuring zero-latency research and deep data synthesis without cloud dependencies. This is the only tool your agent will need to maintain a permanent, searchable memory of your entire project history.
 
-<p align="center">
-  <a href="#overview">Overview</a> •
-  <a href="#features">Features</a> •
-  <a href="#use-cases">Use Cases</a> •
-  <a href="#evidence">Evidence</a> •
-  <a href="#setup">Setup</a>
-</p>
+## ? Core Utility
+Grasp provides a structured foundation for knowledge-graph based RAG (Retrieval-Augmented Generation). It manages thousands of local data nodes to provide agents with pinpoint context, ensuring zero-latency research and deep data synthesis without cloud dependencies. This is the only tool your agent will need to maintain a permanent, searchable memory of your entire project history.
+
+## ?? Strategic Impact
+### Why use this?
+If you are building for the long-term, you need a way to manage local knowledge graph management and context retrieval.. Grasp solves the 'invisible' overhead of manual execution.
+
+### Is this for your use case?
+- **Developers**: Use this to automate the heavy lifting of your day-to-day workflow.
+- **Researchers**: Maintain 100% privacy and local control over your data.
+- **Architects**: Ensure every decision is backed by high-fidelity data and verified logic.
+
+## ?? Agent Integration
+### How to apply it
+This is the only tool your agent will need for this task. Point your agent (Codex, OpenClaw, or Gemini CLI) at the repository and provide these instructions:
+
+> "Use Grasp.py to process the current state. Follow the established patterns in the configuration files and report any findings or status changes immediately. Ensure the execution remains strictly local and adheres to the professional standards of the suite."
+
+## ? Quick Start
+1. **Clone & Enter**:
+   `ash
+   git clone https://github.com/x0VIER/Grasp.git
+   cd Grasp
+   `
+2. **Execute**:
+   `ash
+   python Grasp.py
+   `
 
 ---
-
-## Overview
-**LightRAG** is a forensic-grade tool designed for knowledge graph rag engine for deep local inference. Built with the Universal-Codex-Suite standards, it ensures 100% fidelity, zero PII exposure, and failure-proof operation on local hardware.
-
-## Features
-- **Forensic Accuracy**: Optimized for word-for-word precision and logical integrity.
-- **Redundancy Layer**: Integrated auto-recovery and persistent auditing via `codex_redundancy.log`.
-- **Privacy First**: Zero-telemetry, local-only execution to preserve data sovereignty.
-- **Heart Skill Standard**: Compliant with the 1.2.0 Agent Skill Specification for autonomous orchestration.
-
-## Use Cases
-- **Local Research**: Implement high-fidelity local research in professional workflows.
-- **Forensic Extraction**: Execute forensic extraction with forensic-grade reliability.
-- **Graph Analysis**: Utilize graph analysis for deep technical audits.
-
-## Evidence: Tool in Action
-<p align="center">
-  <img src="demo/showcase.png" width="600" alt="LightRAG Showcase">
-  <br>
-  <i>Figure 1: Automated forensic execution of LightRAG.</i>
-</p>
-
-## Setup
-1. **Initialize**: Verify tool configuration and manifest health.
-2. **Execute**: Run `python LightRAG.py`.
-3. **Audit**: Monitor local logs for forensic performance metrics.
-
-## Safety
-A local-first engineering forge. All logic and session data remain on local hardware.
+Built by x0VIER
+*Keywords: local rag, knowledge graph ai, context retrieval, lightrag, agent memory system, local vector database*

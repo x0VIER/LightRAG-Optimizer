@@ -1,0 +1,5 @@
+networkx
+numpy
+faiss-cpu
+sentence-transformers
+tqdm
